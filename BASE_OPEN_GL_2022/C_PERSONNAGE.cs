@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+using System;
 using OpenGLDotNet;
 
 namespace BASE_OPEN_GL
@@ -26,8 +22,11 @@ namespace BASE_OPEN_GL
 
     public override void Afficher(int P_Qualite)
     {
-      GL.Color3b(100, 100, 100);
-      FG.SolidSphere(Taille, P_Qualite, 13);
+      // Légère "respiration" pour donner vie au personnage
+      double Pulsation = 1.0 + 0.06 * Math.Sin(Temps_Animation * 4.0);
+      GL.Scaled(Pulsation, Pulsation, Pulsation);
+      GL.Color3d(0.95, 0.85, 0.15); // jaune
+      FG.SolidSphere(Taille, P_Qualite, Math.Max(8, P_Qualite / 2));
     }
 
     public void Deplacement()

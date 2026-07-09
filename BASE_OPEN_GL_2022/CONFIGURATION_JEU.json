@@ -1,5 +1,16 @@
 {
-  "TailleCarteX": 100,
-  "TailleCarteY": 100,
-  "IntervalDeplacementPersonnage": 200
+  "TailleCarteX": 40,
+  "TailleCarteY": 25,
+  "IntervalDeplacementPersonnage": 200,
+  "IntervalDeplacementMinimum": 60,
+  "NombreConsommables": 45,
+  "NombreSuperConsommables": 2,
+  "NombreMalus": 6,
+  "NombreEnnemis": 3,
+  "IntervalDeplacementEnnemis": 400,
+  "MultiplicateurMurs": 1.0,
+  "PleinEcran": true,
+  "VSync": true,
+  "SonActif": true,
+  "VitesseRotationDonuts": 90.0
 }
